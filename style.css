@@ -1,0 +1,172 @@
+:root {
+  --cor-principal: #268396;  /* Azul AGRAGEO */
+  --cor-preta: #000000;
+  --cor-fundo: #f7fafc;
+  --cor-secundaria: #267f91;
+  --cor-fonte: #222;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  color: var(--cor-fonte);
+  background-color: var(--cor-fundo);
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  background-color: var(--cor-principal);
+  color: white;
+  padding: 10px 0;
+}
+.header-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.logo {
+  max-height: 70px;
+}
+header nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+header nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+header nav ul li a:hover {
+  color: #d4f0f7;
+}
+
+/* Hero */
+#hero {
+  background: url('https://images.unsplash.com/photo-1575444758702-1c57f457c22f?auto=format&fit=crop&w=1350&q=80') center/cover no-repeat;
+  height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  color: white;
+}
+.hero-overlay {
+  background: rgba(0, 0, 0, 0.55);
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+}
+.hero-content {
+  z-index: 1;
+  text-align: center;
+  width: 80%;
+}
+#hero h2 {
+  font-size: 2.3rem;
+  margin-bottom: 15px;
+}
+#hero button {
+  background-color: var(--cor-principal);
+  border: none;
+  color: white;
+  padding: 12px 25px;
+  cursor: pointer;
+  transition: 0.3s;
+  border-radius: 5px;
+}
+#hero button:hover {
+  background-color: var(--cor-secundaria);
+}
+
+/* Section */
+.section {
+  padding: 70px 0;
+}
+.bg-light {
+  background-color: #ffffff;
+}
+h2 {
+  text-align: center;
+  margin-bottom: 40px;
+  color: var(--cor-principal);
+}
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* Cards */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+.card {
+  background: #f4f4f4;
+  border-radius: 10px;
+  padding: 25px;
+  width: 250px;
+  box-shadow: 0px 3px 8px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+.card h3 {
+  color: var(--cor-principal);
+  margin-bottom: 15px;
+}
+.card button {
+  background-color: var(--cor-principal);
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.card button:hover {
+  background-color: var(--cor-secundaria);
+}
+
+/* Contato */
+#formContato {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 500px;
+  margin: auto;
+}
+#formContato input,
+#formContato textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #999;
+  border-radius: 5px;
+  resize: none;
+}
+#formContato button {
+  background-color: var(--cor-principal);
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+#formContato button:hover {
+  background-color: var(--cor-secundaria);
+}
+
+footer {
+  background-color: var(--cor-preta);
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9rem;
+}

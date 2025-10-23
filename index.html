@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AGRAGEO Consultoria</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Cabeçalho -->
+  <header>
+    <div class="container header-content">
+      <img src="imagens/logo-agrageo.png" alt="Logo AGRAGEO Consultoria" class="logo" />
+      <nav>
+        <ul>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="hero">
+    <div class="hero-overlay">
+      <div class="hero-content">
+        <h2>Geologia, Topografia e Soluções Ambientais</h2>
+        <p>Consultoria técnica especializada em geoprocessamento, engenharia e análise territorial.</p>
+        <button id="btnServicos">Conheça Nossos Serviços</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sobre -->
+  <section id="sobre" class="section">
+    <div class="container">
+      <h2>Quem Somos</h2>
+      <p>
+        A <strong>AGRAGEO Consultoria</strong> é formada por profissionais com sólida experiência em geologia e geoprocessamento.
+        Utilizamos tecnologia de ponta, sensoriamento remoto e modelagem 3D para apoiar projetos nos setores ambiental, minerário e de infraestrutura.
+      </p>
+    </div>
+  </section>
+
+  <!-- Serviços -->
+  <section id="servicos" class="section bg-light">
+    <div class="container">
+      <h2>Serviços Prestados</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Estudos Geológicos</h3>
+          <p>Mapeamentos, caracterizações e análises de solos e rochas para empreendimentos diversos.</p>
+          <button class="btnDetalhes" data-servico="geologia">Saiba Mais</button>
+        </div>
+        <div class="card">
+          <h3>Geoprocessamento</h3>
+          <p>Processamento e interpretação de dados espaciais com uso de SIG e imagens de satélite.</p>
+          <button class="btnDetalhes" data-servico="geo">Saiba Mais</button>
+        </div>
+        <div class="card">
+          <h3>Topografia & Geodésia</h3>
+          <p>Levantamentos planialtimétricos precisos, georreferenciamento e modelagem digital de terreno.</p>
+          <button class="btnDetalhes" data-servico="topografia">Saiba Mais</button>
+        </div>
+        <div class="card">
+          <h3>Consultoria Ambiental</h3>
+          <p>Elaboração de relatórios, diagnósticos e estudos ambientais, suporte a licenciamento e mitigação.</p>
+          <button class="btnDetalhes" data-servico="ambiental">Saiba Mais</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contato -->
+  <section id="contato" class="section">
+    <div class="container">
+      <h2>Fale Conosco</h2>
+      <form id="formContato">
+        <input type="text" id="nome" placeholder="Seu nome" required />
+        <input type="email" id="email" placeholder="Seu e-mail" required />
+        <textarea id="mensagem" placeholder="Descreva sua necessidade" required></textarea>
+        <button type="submit">Enviar Mensagem</button>
+      </form>
+      <p id="msgEnvio"></p>
+    </div>
+  </section>
+
+  <!-- Rodapé -->
+  <footer>
+    <p>© 2024 AGRAGEO CONSULTORIA • Geologia | Topografia | Soluções Ambientais</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
